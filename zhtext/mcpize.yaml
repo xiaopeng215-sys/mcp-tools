@@ -1,0 +1,16 @@
+version: 1
+name: zhtext
+description: |
+  Chinese text processing MCP server. Segmentation, keyword extraction (TF-IDF),
+  POS tagging, text statistics, and language mix detection.
+  Built with @node-rs/jieba (Rust-based, fast, no native compilation needed).
+
+runtime: typescript
+entry: index.js
+
+build:
+  install: npm ci
+
+startCommand:
+  type: stdio
+  command: node index.js
